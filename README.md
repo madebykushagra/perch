@@ -2,6 +2,10 @@
 
 A small shelf for your files. Drop them on it, go to another folder, and drag them out again.
 
+## Download
+
+[Get the latest version](https://github.com/madebykushagra/perch/releases/latest). Windows may warn that the app is unrecognised because it isn't code-signed: choose **More info**, then **Run anyway**.
+
 ## Using it
 
 1. Keep `Perch.exe` in a folder you won't delete, such as `Documents\Perch`.
