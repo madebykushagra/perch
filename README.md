@@ -20,7 +20,7 @@ A small shelf for your files. Drop them on it, go to another folder, and drag th
 - Apps running as administrator can't swap files with Perch.
 - To resize, drag an edge or corner, or hold Ctrl and scroll.
 
-## Building it yourself
+## For developers
 
 Double-click `build.bat`. It uses the C# compiler that already comes with Windows, so there is nothing to install. If the app is running, quit it first.
 
